@@ -1,6 +1,6 @@
 # First Contribution
 
-This sections aims to guide beginners make their first contribution on the Chameleon Website project. 
+This sections aims to guide beginners make their first contribution to the Chameleon Website project. 
 
 You would first need to create a GitHub account, to contribute to this repo. If you do not have git installed on your machine, [install it.](https://git-scm.com/downloads)
 
