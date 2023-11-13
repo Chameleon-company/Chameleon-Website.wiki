@@ -124,3 +124,14 @@ How to fix the problem:
 
 If you go to your forked repository of Chameleon Website on GitHub, you'll see a `Compare & pull request` button. Click on that button.
 
+![Screenshot 2023-11-13 at 8 54 21 pm](https://github.com/Chameleon-company/Chameleon-Website/assets/54379338/e66d1a04-fb6b-4b47-8d35-b5e5706edf1e)
+
+Now provide description in relation to the changes being made and submit the pull request.
+![Screenshot 2023-11-13 at 8 57 34 pm](https://github.com/Chameleon-company/Chameleon-Website/assets/54379338/d7784a9b-f338-452a-a56b-c853aec153be)
+
+You have now created a Pull Request on the Chameleon Website's repo. A member from the Chameleon Website Leadership team would be reviewing the code and merging if successful.
+
+![Screenshot 2023-11-13 at 9 02 20 pm](https://github.com/Chameleon-company/Chameleon-Website/assets/54379338/56d8009d-15cd-4cd7-87a9-c199c17746ee)
+
+
+
