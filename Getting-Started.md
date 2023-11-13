@@ -30,13 +30,33 @@ Open a terminal and run the following git command:
 ```bash
 git clone "url you just copied"
 ```
+## Create a branch
 
-where "url you just copied" (without the quotation marks) is the url to Chameleon Website repo (your fork of this project). See the previous steps to obtain the url.
+Change to the repository directory on your computer (if you are not already there):
+
+```bash
+cd Chameleon-Website
+```
+Now create a branch using the `git branch` command (The standard naming convention for naming branches in the project is your name): 
+```bash
+git branch your-new-branch-name
+```
+For example:
+
+```bash
+git branch mukundnivas
+```
+
+Switch to the branch you have now created with `git checkout` command:
+```bash
+git checkout your-new-branch-name
+```
 
 For example:
 
 ```bash
-git clone https://github.com/mukundnivas/Chameleon-Website.git
+git checkout mukundnivas
 ```
+
 
 
