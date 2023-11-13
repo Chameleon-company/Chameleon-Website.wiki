@@ -58,5 +58,29 @@ For example:
 git checkout mukundnivas
 ```
 
+### Make changes and committing changes
+
+Now make the necessary changes to code base in your preferred IDE. 
+
+
+<img align="right" width="450" src="https://github.com/Chameleon-company/Chameleon-Website/assets/54379338/7014f9f4-601f-482e-a63f-fe22ac80acdb" alt="git status](https://github.com/Chameleon-company/Chameleon-Website/assets/54379338/7014f9f4-601f-482e-a63f-fe22ac80acdb" />
+
+If you go to the project directory and execute the command `git status`, you'll see there are changes and it also mentions the branch you are on.
+
+Add those changes to the branch you just created using the `git add` command:
+
+```bash
+git add .
+```
+
+Now commit those changes using the `git commit` command:
+
+```bash
+git commit -m "description"
+```
+
+replacing `description` with your some description in relation to your changes made in this commit.
+
+
 
 
