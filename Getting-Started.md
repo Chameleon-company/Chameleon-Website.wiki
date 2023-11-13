@@ -58,7 +58,7 @@ For example:
 git checkout mukundnivas
 ```
 
-### Make changes and committing changes
+## Make changes and committing changes
 
 Now make the necessary changes to code base in your preferred IDE. 
 
@@ -81,6 +81,46 @@ git commit -m "description"
 
 replacing `description` with your some description in relation to your changes made in this commit.
 
+## Pushing changes to GitHub
 
+Push your changes using the command `git push`:
 
+```bash
+git push -u origin your-branch-name
+```
+
+replacing `your-branch-name` with the name of the branch you created earlier.
+
+<details>
+<summary> <strong>If you get any errors while pushing, click here:</strong> </summary>
+
+- ### Current branch is behind Error
+     
+```bash
+Pushing to git@github.com:test-project/test-repo.git
+To git@github.com:test-project/test-repo.git
+  ! [rejected]        master -> master (non-fast-forward)
+error: failed to push some refs to 'git@github.com:test-project/test-repo.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. Merge the remote changes (e.g. 'git pull')
+hint: before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+```
+
+“the tip of your current branch is behind its remote counterpart” means that there have been changes on the remote branch that you don’t have locally.
+
+The error message here is because someone else has made changes to the remote branch since you last synchronized your local branch with it. Git is designed to prevent you from accidentally overwriting someone else's work.
+
+How to fix the problem:
+
+- Pull the Latest Changes: Before pushing your changes, it's essential to ensure your local branch is up-to-date with the remote branch. You can do this by running `git pull origin your-branch-name`. Replace `your-branch-name` with the name of your branch.
+
+- Resolve Conflicts.
+
+- Push Your Changes: After you've pulled the latest changes and resolved any conflicts, you can push your changes to GitHub using `git push origin branch-name`.
+</details>
+
+## Submit your changes for review
+
+If you go to your forked repository of Chameleon Website on GitHub, you'll see a `Compare & pull request` button. Click on that button.
 
